@@ -1,0 +1,40 @@
+# ── LLM ──────────────────────────────────────────────────
+anthropic>=0.40.0
+litellm>=1.40.0                  # LLM Gateway，统一调用 + 自动 Langfuse 集成
+
+# ── Embedding ─────────────────────────────────────────────
+voyageai>=0.3.0                  # Voyage AI API embedding
+sentence-transformers>=3.0.0    # 本地 bge-m3
+torch>=2.0.0                     # sentence-transformers 依赖
+
+# ── Agent 编排 ─────────────────────────────────────────────
+langgraph>=0.2.0
+langchain-core>=0.3.0            # LangGraph 依赖
+
+# ── 数据库 ────────────────────────────────────────────────
+psycopg2-binary>=2.9.9
+pgvector>=0.3.0                  # Python pgvector 客户端
+sqlalchemy>=2.0.0
+alembic>=1.13.0
+
+# ── 可观测性 ──────────────────────────────────────────────
+langfuse>=2.0.0
+
+# ── Web 框架 ──────────────────────────────────────────────
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9          # 文件上传
+
+# ── 缓存 + 消息队列 ───────────────────────────────────────
+redis>=5.0.0                     # L1 缓存 + Redis Streams 消息队列
+
+# ── 可靠性 ────────────────────────────────────────────────
+pybreaker>=1.2.0                 # Circuit Breaker 熔断器
+
+# ── 工具 ──────────────────────────────────────────────────
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+python-dotenv>=1.0.0
+httpx>=0.27.0
+tenacity>=8.3.0                  # 重试逻辑
+numpy>=1.26.0
